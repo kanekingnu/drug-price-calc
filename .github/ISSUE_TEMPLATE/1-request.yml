@@ -1,0 +1,30 @@
+name: 改善の要望
+description: ほしい機能や、使いにくいところを教えてください
+title: "[要望] "
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        投稿した内容は**だれでも見られます**。患者さんの情報、勤務先の在庫や取引の内容、パスワードは書かないでください。
+  - type: textarea
+    id: request
+    attributes:
+      label: どうなると助かりますか
+      placeholder: 例：明細を棚ごとに分けて保存したい
+    validations:
+      required: true
+  - type: textarea
+    id: background
+    attributes:
+      label: どんな作業で困っていますか
+      description: わかる範囲で構いません。別の解決方法を考える手がかりになります。
+      placeholder: 例：月末の棚卸で、棚が3つあるので毎回CSVを分けて保存している
+  - type: dropdown
+    id: device
+    attributes:
+      label: 主に使っている端末
+      options:
+        - パソコン
+        - スマートフォン
+        - タブレット

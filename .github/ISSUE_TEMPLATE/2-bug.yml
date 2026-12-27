@@ -1,0 +1,33 @@
+name: 不具合の報告
+description: 動かない、表示がおかしい、金額が合わない など
+title: "[不具合] "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        投稿した内容は**だれでも見られます**。患者さんの情報、勤務先の在庫や取引の内容、パスワードは書かないでください。画像を付けるときも、写り込みに気をつけてください。
+  - type: textarea
+    id: what
+    attributes:
+      label: 何が起きましたか
+      placeholder: 例：「5mL1瓶」の薬の金額が、薬価×数量と合わない
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: 起きるまでの操作
+      placeholder: |
+        1. 「〇〇」を検索して追加した
+        2. 数量に 2.5 と入れた
+  - type: input
+    id: drug
+    attributes:
+      label: 関係する薬の名前か薬価基準コード
+      description: 特定の薬で起きる場合だけで構いません。
+  - type: input
+    id: environment
+    attributes:
+      label: 端末とブラウザ
+      placeholder: 例：iPhone の Safari、Windows の Chrome
