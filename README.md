@@ -131,7 +131,10 @@ go run . -out ../../public/data/yakka.json -baseline ../../public/data/baseline.
 
 ## ご意見・不具合
 
-[Issue](https://github.com/kanekingnu/drug-price-calc/issues/new/choose) から送ってください。内容は公開されるので、患者さんの情報や勤務先の在庫などは書かないでください。
+- [フォーム](https://docs.google.com/forms/d/e/1FAIpQLScFNUQYItoG3jStwZrVoNxeYT3dl75QNOzEYtsy12zBh6XsHQ/viewform)：登録なしで送れます。個人や勤務先がわからない形に書き直して、Issue にすることがあります。
+- [GitHub の Issue](https://github.com/kanekingnu/drug-price-calc/issues/new/choose)：投稿はそのまま公開されます。
+
+どちらにも、患者さんの情報や勤務先の在庫などは書かないでください。
 
 ## 出典と免責
 

@@ -21,18 +21,20 @@ export function SourceNotes({ sources, oldSources }: Props) {
                 <dd>
                   <time dateTime={s.effectiveDate}>{formatDate(s.effectiveDate)}</time>（{groupDigits(String(s.count))}品目）
                 </dd>
-        
-      </div>
-          ))}
-        </dl>
-      </section>
-      <section aria-labelledby="feedback-title">
-        <h2 id="feedback-title">ご意見・不具合</h2>
-        <p>
-          <a href="https://github.com/kanekingnu/drug-price-calc/issues/new/choose">GitHubで改善の要望や不具合を送る</a>
-        </p>
-        <p>GitHubのアカウントが必要です。内容は公開されます。</p>
-      </section>
+              </div>
+            ))}
+          </dl>
+        </section>
+        <section aria-labelledby="feedback-title">
+          <h2 id="feedback-title">ご意見・不具合</h2>
+          <p>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLScFNUQYItoG3jStwZrVoNxeYT3dl75QNOzEYtsy12zBh6XsHQ/viewform">フォームで送る</a>（登録は要りません）
+          </p>
+          <p>
+            <a href="https://github.com/kanekingnu/drug-price-calc/issues/new/choose">GitHubで送る</a>（アカウントが必要です）
+          </p>
+          <p>フォームの内容は、個人や勤務先がわからない形に書き直して公開することがあります。GitHubの投稿はそのまま公開されます。</p>
+        </section>
       </div>
       <section aria-labelledby="source-title">
         <h2 id="source-title">出典</h2>
