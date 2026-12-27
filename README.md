@@ -129,6 +129,10 @@ go run . -out ../../public/data/yakka.json -baseline ../../public/data/baseline.
 
 - オフライン対応
 
+## ご意見・不具合
+
+[Issue](https://github.com/kanekingnu/drug-price-calc/issues/new/choose) から送ってください。内容は公開されるので、患者さんの情報や勤務先の在庫などは書かないでください。
+
 ## 出典と免責
 
 - 薬価データは[「薬価基準収載品目リスト及び後発医薬品に関する情報について」](https://www.mhlw.go.jp/topics/2026/04/tp20260401-01.html)（厚生労働省）を、kanekingnu が加工して作成しました。英数字と記号を半角にし、必要な項目だけを取り出しています。元のデータは[公共データ利用規約（第1.0版）](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0)に従って利用しています。

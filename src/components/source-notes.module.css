@@ -16,6 +16,12 @@
   max-width: 42em;
 }
 
+.column {
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+
 .dates div {
   display: flex;
   gap: 0.75rem;

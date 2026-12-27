@@ -11,19 +11,29 @@ export function SourceNotes({ sources, oldSources }: Props) {
   const oldPages = [...new Set(oldSources.map((s) => s.pageUrl))];
   return (
     <footer className={styles.notes}>
-      <section aria-labelledby="dates-title">
-        <h2 id="dates-title">薬価の適用日</h2>
-        <dl className={styles.dates}>
-          {sources.map((s) => (
-            <div key={s.category}>
-              <dt>{s.category}</dt>
-              <dd>
-                <time dateTime={s.effectiveDate}>{formatDate(s.effectiveDate)}</time>（{groupDigits(String(s.count))}品目）
-              </dd>
-            </div>
+      <div className={styles.column}>
+        <section aria-labelledby="dates-title">
+          <h2 id="dates-title">薬価の適用日</h2>
+          <dl className={styles.dates}>
+            {sources.map((s) => (
+              <div key={s.category}>
+                <dt>{s.category}</dt>
+                <dd>
+                  <time dateTime={s.effectiveDate}>{formatDate(s.effectiveDate)}</time>（{groupDigits(String(s.count))}品目）
+                </dd>
+        
+      </div>
           ))}
         </dl>
       </section>
+      <section aria-labelledby="feedback-title">
+        <h2 id="feedback-title">ご意見・不具合</h2>
+        <p>
+          <a href="https://github.com/kanekingnu/drug-price-calc/issues/new/choose">GitHubで改善の要望や不具合を送る</a>
+        </p>
+        <p>GitHubのアカウントが必要です。内容は公開されます。</p>
+      </section>
+      </div>
       <section aria-labelledby="source-title">
         <h2 id="source-title">出典</h2>
         <p>
